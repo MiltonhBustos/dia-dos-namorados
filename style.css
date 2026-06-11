@@ -92,6 +92,7 @@ button:hover{
     backdrop-filter:blur(10px);
     padding:30px;
     border-radius:20px;
+    text-align: left;
 }
 
 .carta h2{
@@ -130,7 +131,7 @@ button:hover{
 
     .carta p{
         font-size:1rem;
-        text-align:left;
+        text-align: left;
     }
 }
 
@@ -242,4 +243,62 @@ button:hover{
 
 .slide.active{
     opacity: 1;
+}
+
+.mensagem-final{
+    margin-top:50px;
+    padding:40px;
+    background:rgba(255,255,255,.15);
+    border-radius:20px;
+    animation:fadeIn 2s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* SURPRESA FINAL */
+
+.surpresa-final{
+    margin: 60px auto;
+    text-align:center;
+}
+
+.surpresa-final h2{
+    margin-bottom:20px;
+}
+
+.mensagem-final{
+    max-width:900px;
+    margin:40px auto;
+    padding:40px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    animation:aparecer 1.5s ease;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
 }

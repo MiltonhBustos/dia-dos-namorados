@@ -109,7 +109,6 @@ function atualizarContador(){
 atualizarContador();
 setInterval(atualizarContador,1000);
 //------------------------------------------------------
-let slideAtual = 0;
 
 const slides = document.querySelectorAll(".slide");
 
@@ -131,4 +130,40 @@ if(slides.length > 0){
     }
 
     setInterval(trocarSlide,3000);
+}
+
+//------------------------------------------------------
+// EFEITO MÁQUINA DE ESCREVER
+
+const textoTitulo =
+"Feliz Dia dos Namorados ❤️";
+
+let indiceTitulo = 0;
+
+function escreverTitulo(){
+
+    if(indiceTitulo < textoTitulo.length){
+
+        document
+            .getElementById("titulo")
+            .innerHTML += textoTitulo.charAt(indiceTitulo);
+
+        indiceTitulo++;
+
+        setTimeout(escreverTitulo, 100);
+    }
+}
+
+escreverTitulo();
+//------------------------------------------------------
+function surpresaFinal(){
+
+    document
+        .getElementById("mensagemFinal")
+        .classList.remove("hidden");
+
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth"
+    });
 }
